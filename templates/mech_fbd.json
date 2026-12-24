@@ -1,0 +1,1 @@
+{"object": {"shape": "block", "w": 0.9, "h": 0.6, "label": "m"}, "forces": [{"name": "G", "dir": -90, "mag": 1.0, "label": "$G=mg$"}, {"name": "N", "dir": 90, "mag": 1.0}, {"name": "f", "dir": 180, "mag": 0.5}]}
